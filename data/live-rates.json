@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T21:24:16.112Z",
+  "updatedAt": "2026-12-24T22:04:35.025Z",
   "source": "FRED",
   "series": {
     "MORTGAGE30US": {
-      "date": "2026-12-17",
-      "rate": 7.15
+      "date": "2026-12-24",
+      "rate": 7.21
     },
     "MORTGAGE15US": {
-      "date": "2026-12-17",
-      "rate": 6.55
+      "date": "2026-12-24",
+      "rate": 6.59
     }
   }
 }
